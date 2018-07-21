@@ -1,4 +1,4 @@
-Installing the bot and plugin: [Setup guide](https://github.com/KarlOfDuty/SCPDiscord/wiki/Bot-Config-Guide)
+Installing the bot and plugin: [Setup guide](https://github.com/KarlOfDuty/SCPDiscord/wiki/Setup-Guide)
 
 Configuring the bot: [Bot config guide](https://github.com/KarlOfDuty/SCPDiscord/wiki/Bot-Config-Guide)
 
