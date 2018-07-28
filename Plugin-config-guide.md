@@ -1,6 +1,6 @@
 ## Plugin config guide:
 
-All config entries are listed below, here is a description of what the possible options for them are.
+All config entries are listed below, here is a description of what the possible options for them are. Put them in the server config.
 
 **Possible connection settings:**
 
