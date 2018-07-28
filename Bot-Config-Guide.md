@@ -17,10 +17,13 @@ The different options are described in the config:
   "prefix": "+",
 
   "_description": "Port to listen on.",
-  "port": 8888,
+  "listeningPort": 8888,
 
-  "_description": "Channel to post generic plugin messages in. Everything set to 'default' in the plugin config goes to this channel",
-  "genericMessagesChannel": "add-channel-id-here"
+  "_description": "Channel to post generic plugin messages in. Also the channel to check for Discord commands in",
+  "genericMessagesChannel": "add-channel-id-here",
+
+  "_description": "Log more messages to the console, useful for debugging",
+  "verbose": false
 }
 ```
 
