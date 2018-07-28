@@ -34,7 +34,7 @@ discord_channel_onintercomcooldowncheck
 * `true` - Logs all messages sent to Discord to the console, useful for setup or debugging.
 * `false` - Disables this option, this is the default value if this option is not set.
 
-**Recommended config settings (The ones I use for my server and includes all config options):**
+**Recommended config settings (The config I use for my server, includes all config options):**
 
 ```yaml
 # Connection settings
