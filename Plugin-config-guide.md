@@ -4,12 +4,12 @@ All config entries are listed below, here is a description of what the possible 
 
 **Possible connection settings:**
 
-Well, an IP address for the IP entry and a port for the port entry, pretty self explanatory. Defaults to 127.0.0.1 and 8888 if not included in the config.
+Well, an IP address or domain name for the IP entry and a port for the port entry, pretty self explanatory. Defaults to 127.0.0.1 and 8888 if not included in the config.
 
 **Possible channel settings:**
 
-* off - Event is not sent to Discord. If an entry does not exist in your config it will default to this.
-* default - The event is sent to the default Discord channel designated designated in the Bot's config.
+* `off` - Event is not sent to Discord. If an entry does not exist in your config it will default to this.
+* `default` - The event is sent to the default Discord channel designated designated in the Bot's config.
 * `<channel-id>` - The event is sent to this channel, get the channel ID by turning on developer mode in Discord and right click on the channel.
 
 You can find descriptions for each event here: https://github.com/Grover-c13/Smod2/tree/master/Smod2/Smod2/EventSystem/EventHandlers
@@ -26,8 +26,13 @@ discord_channel_onintercomcooldowncheck
 
 **Possible date format settings (for discord_formatting_date):**
 
-* off - No timestamp is added to the messages.
+* `off`- No timestamp is added to the messages.
 * `<time format string>` - Example: `dd-mm-yyyy HH:mm:ss` results in `[21-07-2018 14:18:26]: `. Click [here](https://msdn.microsoft.com/en-us/library/8kb3ddd4(v=vs.85).aspx) for all available format specifiers. If you do not add this entry to the config it will default to `HH:mm:ss`
+
+**Possible discord_verbose settings:**
+
+* `true` - Logs all messages sent to Discord to the console, useful for setup or debugging.
+* `false` - Disables this option, this is the default value if this option is not set.
 
 **Recommended config settings (The ones I use for my server and includes all config options):**
 
@@ -83,6 +88,7 @@ discord_channel_onsetrolemaxhp: off
 discord_channel_onteamrespawn: default
 discord_channel_onsetscpconfig: off
 
-# Formatting settings
+# Misc options
 discord_formatting_date: off
+discord_verbose: false
 ```
