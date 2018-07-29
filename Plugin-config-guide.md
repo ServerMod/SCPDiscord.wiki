@@ -76,6 +76,10 @@ discord_channel_onpocketdimensionexit: default
 discord_channel_onpocketdimensionenter: default
 discord_channel_onpocketdimensiondie: default
 discord_channel_onthrowgrenade: default
+discord_channel_onplayerinfected: off
+discord_channel_onspawnragdoll: off
+discord_channel_onlure: default
+discord_channel_oncontain106: default
 
 # Admin events. Options: off, default or a channel id
 discord_channel_onadminquery: off
