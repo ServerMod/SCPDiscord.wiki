@@ -37,7 +37,8 @@ As this config is basically just doing lots of replacements on the same message 
 3. The `global_regex` replacements are executed, I use this to fix names of variables such as classes and items.
 4. The message specific `regex` is executed, I use this for simple logic replacements such as 
 ```yaml
-# This replaces isopen:<var:open> with close if the door is open and with open if the door is closed.
+# This replaces isopen:<var:open> with close if the door is open
+# and with open if the door is closed.
 message: "<var:name> (<var:steamid>) tried to isopen:<var:open> a locked door."
 regex: ["isopen:True":"close", "isopen:False":"open"]
 ```
