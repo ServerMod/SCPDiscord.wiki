@@ -1,6 +1,6 @@
 ## Setup:
 
-**Bot:**
+### **Bot:**
 
 1. [Install Node](https://nodejs.org/en/download/package-manager)
 
@@ -14,6 +14,6 @@
 
 4. Run start.bat or start.sh to start the bot. Alternatively use `node .` or `node DiscordBot.js` from commandline while in the bot's directory. The start.sh script starts the server in a screen so you can simply press `ctrl-A` `ctrl-d` to have it run in the background. For more info google `linux screen`.
 
-**Plugin:**
+### **Plugin:**
 
 Put SCPDiscord.dll in your sm_plugins directory and follow the [plugin config instructions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide).
