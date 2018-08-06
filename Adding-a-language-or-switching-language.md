@@ -30,7 +30,9 @@ If you are interested in learning how regex works use this link to start learnin
 
 ### Order of operations
 
-As this config is basically just doing lots of replacements on the same message before sending it, the order of operation may matter to you. It is as follows:
+As this config is basically just doing lots of replacements on the same message before sending it, the order of operation may matter to you. 
+
+It is as follows:
 
 1. The unparsed message is read from the config.
 2. All variables are added to the message except names
