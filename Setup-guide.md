@@ -16,4 +16,8 @@
 
 ### **Plugin:**
 
+(0.2.0+)
+Extract the SCPPlugin archive in the `sm_plugins` directory and follow the [plugin config instructions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide).
+
+(Old versions)
 Put SCPDiscord.dll in your sm_plugins directory and follow the [plugin config instructions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide).
