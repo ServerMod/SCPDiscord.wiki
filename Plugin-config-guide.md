@@ -24,7 +24,7 @@ discord_channel_onintercom
 discord_channel_onintercomcooldowncheck
 ```
 
-**Possible date format settings (for discord_formatting_date):**
+**Possible discord_formatting_date settings:**
 
 * `off`- No timestamp is added to the messages.
 * `<time format string>` - Example: `dd-mm-yyyy HH:mm:ss` results in `[21-07-2018 14:18:26]: `. Click [here](https://msdn.microsoft.com/en-us/library/8kb3ddd4(v=vs.85).aspx) for all available format specifiers. If you do not add this entry to the config it will default to `HH:mm:ss`
@@ -33,6 +33,10 @@ discord_channel_onintercomcooldowncheck
 
 * `true` - Logs all messages sent to Discord to the console, useful for setup or debugging.
 * `false` - Disables this option, this is the default value if this option is not set.
+
+**Possible discord_language settings:**
+
+* The name of a language file located in `SCPDiscord_Languages/` of your config directory (must be lower-case). Default value is `english`. More info [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Adding-a-language-or-switching-language).
 
 **Recommended config settings (The config I use for my server, includes all config options):**
 
@@ -95,4 +99,5 @@ discord_channel_onsetscpconfig: off
 # Misc options
 discord_formatting_date: off
 discord_verbose: false
+discord_language: english
 ```
