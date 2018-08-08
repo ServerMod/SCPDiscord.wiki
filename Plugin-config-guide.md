@@ -53,7 +53,8 @@ discord_channel_oncheckroundend: off
 discord_channel_onroundend: default
 discord_channel_onwaitingforplayers: default
 discord_channel_onroundrestart: off
-discord_channel_onsetservername: off
+discord_channel_onsetservername: default
+discord_channel_onscenechanged: default
 
 # Environment events. Options: off, default or a channel id
 discord_channel_onscp914activate: off
@@ -68,7 +69,7 @@ discord_channel_onplayerhurt: off
 discord_channel_onplayerpickupitem: off
 discord_channel_onplayerdropitem: off
 discord_channel_onplayerjoin: default
-discord_channel_onnicknameset: off
+discord_channel_onnicknameset: default
 discord_channel_onassignteam: off
 discord_channel_onsetrole: default
 discord_channel_oncheckescape: default
@@ -84,6 +85,11 @@ discord_channel_onplayerinfected: off
 discord_channel_onspawnragdoll: off
 discord_channel_onlure: default
 discord_channel_oncontain106: default
+discord_channel_onmedkituse: default
+discord_channel_onshoot: off
+discord_channel_on106createportal: off
+discord_channel_on106teleport: off
+discord_channel_onelevatoruse: off
 
 # Admin events. Options: off, default or a channel id
 discord_channel_onadminquery: off
