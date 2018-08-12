@@ -2,6 +2,8 @@
 
 There are several languages included in the plugin dll. The current languages are:
 * English (default)
+* Russian
+* French
 
 You can choose which language you want to use by setting the config entry `discord_language` to the name of the language in all lower-case.
 
