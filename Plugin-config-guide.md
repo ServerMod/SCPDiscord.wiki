@@ -53,7 +53,7 @@ discord_channel_oncheckroundend: off
 discord_channel_onroundend: default
 discord_channel_onwaitingforplayers: default
 discord_channel_onroundrestart: off
-discord_channel_onsetservername: default
+discord_channel_onsetservername: off
 discord_channel_onscenechanged: default
 
 # Environment events. Options: off, default or a channel id
