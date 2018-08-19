@@ -2,11 +2,11 @@
 
 All config entries are listed below, here is a description of what the possible options for them are. Put them in the server config.
 
-**Possible connection settings:**
+### **Possible connection settings:**
 
 Well, an IP address or domain name for the IP entry and a port for the port entry, pretty self explanatory. Defaults to 127.0.0.1 and 8888 if not included in the config.
 
-**Possible channel settings:**
+### **Possible channel settings:**
 
 * `off` - Event is not sent to Discord. If an entry does not exist in your config it will default to this.
 * `default` - The event is sent to the default Discord channel designated designated in the Bot's config.
@@ -24,21 +24,60 @@ discord_channel_onintercom
 discord_channel_onintercomcooldowncheck
 ```
 
-**Possible discord_formatting_date settings:**
+### **Possible discord_formatting_date settings:**
 
 * `off`- No timestamp is added to the messages.
 * `<time format string>` - Example: `dd-mm-yyyy HH:mm:ss` results in `[21-07-2018 14:18:26]: `. Click [here](https://msdn.microsoft.com/en-us/library/8kb3ddd4(v=vs.85).aspx) for all available format specifiers. If you do not add this entry to the config it will default to `HH:mm:ss`
 
-**Possible discord_verbose settings:**
+### **Possible discord_verbose settings:**
 
 * `true` - Logs all messages sent to Discord to the console, useful for setup or debugging.
 * `false` - Disables this option, this is the default value if this option is not set.
 
-**Possible discord_language settings:**
+### **Possible discord_language settings:**
 
 * The name of a language file located in `SCPDiscord_Languages/` of your config directory (must be lower-case). Default value is `english`. More info [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Adding-a-language-or-switching-language).
 
-**Recommended config settings (The config I use for my server, includes all config options):**
+### **Possible discord_server_status settings:**
+
+The topic to be displayed in the selected channel. Supports variables through the same formatting as the language files, check the example below for info.
+
+**Variables:**
+
+* players
+* maxplayers
+* ip
+* port
+* isvisible
+* isverified
+* uptime
+* warheaddetonated
+* decontaminated
+* roundduration
+* dclassalive
+* dclassdead
+* dclassescaped
+* dclassstart
+* mtfalive
+* scientistsalive
+* scientistsdead
+* scientistsescaped
+* scientistsstart
+* scpalive
+* scpdead
+* scpkills
+* scpstart
+* zombies
+
+### **Possible discord_server_status_regex settings:**
+
+A dictionary of replacement actions executed in order of writing, the first being the regular expression designating the string to replace and the second being the replacement.
+
+### **Possible discord_server_status_channel settings:**
+
+Same as the other channel settings, default, off or a channel id. Specifies the channel to put the channel topic in.
+
+### **Recommended config settings (The config I use for my server, includes all config options):**
 
 ```yaml
 # Connection settings
@@ -106,4 +145,7 @@ discord_channel_onsetscpconfig: off
 discord_formatting_date: off
 discord_verbose: false
 discord_language: english
+discord_server_status: Players online: <var:players>/<var:maxplayers>. Round has lasted <var:roundduration> minutes. Active SCP: <var:scpalive>. Warhead switchdetonation<var:warheaddetonated> been detonated. Server has been online for <var:uptime> minutes. Direct connect: <var:ip>:<var:port>
+discord_server_status_regex: switchdetonationTrue:has,switchdetonationFalse:has not
+discord_server_status_channel: default
 ```
