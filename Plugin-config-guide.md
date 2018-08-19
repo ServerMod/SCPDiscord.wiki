@@ -75,7 +75,7 @@ A dictionary of replacement actions executed in order of writing, the first bein
 
 ### **Possible discord_server_status_channel settings:**
 
-Same as the other channel settings, default, off or a channel id. Specifies the channel to put the channel topic in.
+Same as the other channel settings, `default`, `off` or a `channel id`. Specifies the channel to put the channel topic in.
 
 ### **Recommended config settings (The config I use for my server, includes all config options):**
 
