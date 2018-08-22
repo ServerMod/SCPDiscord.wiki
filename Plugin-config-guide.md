@@ -145,6 +145,7 @@ discord_channel_onsetscpconfig: off
 discord_formatting_date: off
 discord_verbose: false
 discord_language: english
+discord_activity_playercount: on
 discord_server_status: Players online: <var:players>/<var:maxplayers>. Round has lasted <var:roundduration> minutes. Active SCP: <var:scpalive>. Warhead switchdetonation<var:warheaddetonated> been detonated. Server has been online for <var:uptime> minutes. Direct connect: <var:ip>:<var:port>
 discord_server_status_regex: switchdetonationTrue:has,switchdetonationFalse:has not
 discord_server_status_channel: default
