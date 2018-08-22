@@ -38,6 +38,12 @@ discord_channel_onintercomcooldowncheck
 
 * The name of a language file located in `SCPDiscord_Languages/` of your config directory (must be lower-case). Default value is `english`. More info [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Adding-a-language-or-switching-language).
 
+### **Possible discord_activity_playercount settings:**
+
+* `on` - This server's player count is posted to the bot's activity
+
+* `off` - This server's player count is not posted to the bot's activity
+
 ### **Possible discord_server_status settings:**
 
 The topic to be displayed in the selected channel. Supports variables through the same formatting as the language files, check the example below for info.
