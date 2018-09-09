@@ -135,6 +135,9 @@ discord_channel_onshoot: off
 discord_channel_on106createportal: off
 discord_channel_on106teleport: off
 discord_channel_onelevatoruse: off
+discord_channel_onhandcuff: default
+discord_channel_onplayertriggertesla: off
+discord_channel_onscp914changeknob: off
 
 # Admin events. Options: off, default or a channel id
 discord_channel_onadminquery: off
@@ -146,6 +149,7 @@ discord_channel_ondecideteamrespawnqueue: off
 discord_channel_onsetrolemaxhp: off
 discord_channel_onteamrespawn: default
 discord_channel_onsetscpconfig: off
+discord_channel_onsetntfunitname: default
 
 # Misc options
 discord_formatting_date: off
