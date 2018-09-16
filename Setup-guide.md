@@ -4,7 +4,7 @@
 
 1. [Install Node](https://nodejs.org/en/download/package-manager)
 
-2. [Download the SCPDiscordBot archive](https://github.com/KarlOfDuty/SCPDiscord/releases) and extract it anywhere you wish outside of the server directory.
+2. [Download the SCPDiscord archive](https://github.com/KarlOfDuty/SCPDiscord/releases) and extract the bot anywhere you wish outside of the server directory.
 
 * If you download the bot directly from the repository rather than the release tab you may have to add Discord.js by doing `npm install discord.js` while in the bot's directory.
 
@@ -17,7 +17,7 @@
 ### **Plugin:**
 
 (0.2.0+)
-Extract the SCPPlugin archive in the `sm_plugins` directory and follow the [plugin config instructions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide).
+Extract the Plugin folder into the `sm_plugins` directory and follow the [plugin config instructions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide).
 
 (Old versions)
 Put SCPDiscord.dll in your sm_plugins directory and follow the [plugin config instructions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide).
