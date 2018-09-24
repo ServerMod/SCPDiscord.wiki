@@ -24,27 +24,27 @@ discord_channel_onintercom
 discord_channel_onintercomcooldowncheck
 ```
 
-### **Possible discord_formatting_date settings:**
+### **discord_formatting_date**
 
 * `off`- No timestamp is added to the messages.
 * `<time format string>` - Example: `dd-mm-yyyy HH:mm:ss` results in `[21-07-2018 14:18:26]: `. Click [here](https://msdn.microsoft.com/en-us/library/8kb3ddd4(v=vs.85).aspx) for all available format specifiers. If you do not add this entry to the config it will default to `HH:mm:ss`
 
-### **Possible discord_verbose settings:**
+### **discord_verbose**
 
 * `true` - Logs all messages sent to Discord to the console, useful for setup or debugging.
 * `false` - Disables this option, this is the default value if this option is not set.
 
-### **Possible discord_language settings:**
+### **discord_language**
 
 * The name of a language file located in `SCPDiscord_Languages/` of your config directory (must be lower-case). Default value is `english`. More info [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Adding-a-language-or-switching-language).
 
-### **Possible discord_activity_playercount settings:**
+### **discord_activity_playercount**
 
 * `on` - This server's player count is posted to the bot's activity
 
 * `off` - This server's player count is not posted to the bot's activity
 
-### **Possible discord_server_status settings:**
+### **discord_server_status**
 
 The topic to be displayed in the selected channel. Supports variables through the same formatting as the language files, check the example below for info.
 
@@ -74,14 +74,19 @@ The topic to be displayed in the selected channel. Supports variables through th
 * scpkills
 * scpstart
 * zombies
+* tps
 
-### **Possible discord_server_status_regex settings:**
+### **discord_server_status_regex**
 
 A dictionary of replacement actions executed in order of writing, the first being the regular expression designating the string to replace and the second being the replacement.
 
-### **Possible discord_server_status_channel settings:**
+### **discord_server_status_channel**
 
 Same as the other channel settings, `default`, `off` or a `channel id`. Specifies the channel to put the channel topic in.
+
+### **discord_overwrite_language**
+
+Specifies whether or not to overwrite the language file with the latest version on every restart. If you want to make changes to a language file you need to turn this `false` or rename the file to something else.
 
 ### **Recommended config settings (The config I use for my server, includes all config options):**
 
@@ -156,7 +161,8 @@ discord_formatting_date: off
 discord_verbose: false
 discord_language: english
 discord_activity_playercount: on
-discord_server_status: Players online: <var:players>/<var:maxplayers>. Round has lasted <var:roundduration> minutes. Active SCP: <var:scpalive>. Warhead switchdetonation<var:warheaddetonated> been detonated. Server has been online for <var:uptime> minutes. Direct connect: <var:ip>:<var:port>
+discord_server_status: Players online: <var:players>/<var:maxplayers>. Round has lasted <var:roundduration> minutes. Active SCP: <var:scpalive>. Warhead switchdetonation<var:warheaddetonated> been detonated. Server uptime: <var:uptime> minutes. TPS: <var:tps> Direct connect: <var:ip>:<var:port>
 discord_server_status_regex: switchdetonationTrue:has,switchdetonationFalse:has not
 discord_server_status_channel: default
+discord_overwrite_language: true
 ```
