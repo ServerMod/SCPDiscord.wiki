@@ -9,7 +9,7 @@ You can choose which language you want to use by setting the config entry `disco
 
 # Editing a language
 
-If you only want to edit a language file you need to turn off `discord_overwrite_language` in the config. Otherwise your changes will be overwritten on server restart. 
+If you only want to edit a language file you need to turn off `discord_overwrite_language` in the config. Otherwise your changes will be overwritten on server restart. You can find the existing files in `SCPDiscord_Languages/` in your config directory.
 
 # Adding a new language
 
