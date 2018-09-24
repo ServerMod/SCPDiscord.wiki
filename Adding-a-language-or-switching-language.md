@@ -7,11 +7,15 @@ There are several languages included in the plugin dll. The current languages ar
 
 You can choose which language you want to use by setting the config entry `discord_language` to the name of the language in all lower-case.
 
+# Editing a language
+
+If you only want to edit a language file you need to turn off `discord_overwrite_language` in the config. Otherwise your changes will be overwritten on server restart. 
+
 # Adding a new language
 
 If your language is not included by default, you can add a new one by renaming one of the existing language files and editing it. You can find the existing files in `SCPDiscord_Languages/` in your config directory.
 
-Do not keep the same name as the included language files are overwritten with the latest version every time the server starts. If you for instance want to make a new English version localised to the UK, name it `english_uk.yml` or something similar, or just anything you want, I don't really care.
+Do not keep the same name as the included language files are overwritten with the latest version every time the server starts unless you turn discord_overwrite_language off in the config. If you for instance want to make a new English version localised to the UK, name it `english_uk.yml` or something similar.
 
 The file name is what you put in the `discord_language` config entry later to use your new language, and has to be all lower-case.
 
