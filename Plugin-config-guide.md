@@ -18,10 +18,11 @@ All events are listed inside of those files.
 
 It is recommended to keep the following events off as they trigger regularly and will spam your discord channels:
 
-```
+```yaml
 discord_channel_oncheckroundend
 discord_channel_onintercom
 discord_channel_onintercomcooldowncheck
+discord_channel_onshoot
 ```
 
 ### **discord_formatting_date**
