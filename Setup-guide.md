@@ -12,7 +12,7 @@
 
 3. Follow the [bot config guide](https://github.com/KarlOfDuty/SCPDiscord/wiki/Bot-Config-Guide).
 
-4. Run start.bat or start.sh to start the bot. Alternatively use `node .` or `node DiscordBot.js` from commandline while in the bot's directory. The start.sh script starts the server in a screen so you can simply press `ctrl-A` `ctrl-d` to have it run in the background. For more info google `linux screen`.
+4. Run start.bat or start.sh to start the bot. Alternatively use `node .` or `node DiscordBot.js` from commandline while in the bot's directory. The start.sh script starts the server in a screen so you can simply press `ctrl-A` `ctrl-d` to have it run in the background. For more info google `linux screen`. If the bot closes instantly add `PAUSE` at the end of the batch file to read any errors.
 
 ### **Plugin:**
 
