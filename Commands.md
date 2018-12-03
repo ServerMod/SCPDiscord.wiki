@@ -150,7 +150,8 @@ Enter the console command starting with your command prefix. Example with comman
 
 **Command usage:**
 
-`scpd_unsync <discordid>` - Manually remove a player from being synced to discord
+`scpd_unsync <discordid>` - Manually remove a player from being synced to discord.
+
 **Variables:**
 
 * `<discordid>` - The Discord user ID of the player to be removed.
