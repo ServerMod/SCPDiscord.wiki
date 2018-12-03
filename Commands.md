@@ -32,7 +32,7 @@ Valid time units:
 
 * `<steamid>` - The SteamID of the player to be banned.
 
-* `<duration>` - The duration of the ban, time formatting info below.
+* `<duration>` - The duration of the ban, time formatting info above.
 
 * `(reason)` - Optional reason for the ban.
 
