@@ -12,4 +12,4 @@
 
 ## Usage
 
-[Commands]()
+[Commands](https://github.com/KarlOfDuty/SCPDiscord/wiki/Commands)
