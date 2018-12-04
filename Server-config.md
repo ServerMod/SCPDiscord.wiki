@@ -12,3 +12,5 @@ The plugin does only have one single entry in the server config and it is very i
 If you have three servers on Windows and you set `scpdiscord_config` to server1.yml, server2.yml and server3.yml respectively they will create the following files when started:
 
 ![](https://cdn.discordapp.com/attachments/490327563525292032/519654938746552328/unknown.png)
+
+These files are plugin configs for SCPDiscord and you can learn how to set them up in the next step [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide)
