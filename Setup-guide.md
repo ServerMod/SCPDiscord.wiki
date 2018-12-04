@@ -20,6 +20,6 @@
 
 Extract the Plugin folder into the `sm_plugins` directory and follow the [plugin config instructions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide).
 
-All plugin files are placed in the SCPDiscord folder in your global config directory when the plugin is first started.
+All plugin files are placed in the SCPDiscord folder inside your global config directory when the plugin is first started.
 
-The only server config entry is `scpdiscord_config` which decides what plugin config to use. Default is `config.yml`.
+To learn how to set up your configs continue to the next step [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Server-config)
