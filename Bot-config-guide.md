@@ -1,12 +1,18 @@
-## Bot config guide:
+## Important bot info:
+
+The recommended setup is that you run one bot server per SCPSL server you have. The reason for this is that one discord bot can only send 5 messages per 5 seconds, so if you have lots of servers sending to the same bot it will get throttled.
+
+Also, if you have downloaded the bot directly from the repo rather than from the releases tab you have to rename the config from `default_config.json` to `config.json`. This is to make sure I or anyone else who adds to this bot don't accidentally post their bot token or other sensitive information in the public repository.
+
+## Bot setup:
 
 First of all you need to create a bot and add it to your server from here: https://discordapp.com/developers/ 
 
 This is very simple, and you can follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token).
 
-If you have downloaded it directly from the repo rather than from the releases tab you have to rename the config from `default_config.json` to `config.json`. This is to make sure I or anyone else who adds to this bot don't accidentally post their bot token or other sensitive information in the public repository.
+## Config setup:
 
-The different options are described in the config:
+The different options are described in the config. Get Discord IDs by turning on developer mode in Discord and right clicking on a server or user. RoleIDs cannot be gained as easily through Discord so they are displayed when the bot starts.
 
 ```yaml
 # The bot token from https://discordapp.com/developers/
@@ -15,7 +21,7 @@ token: "add-your-token-here"
 # Prefix for discord commands
 prefix: "+"
 
-# Port to listen on
+# Port to listen on, this has to be the same as the "bot port" in the plugin config and all bots you run have to have different ports or they will clash.
 listeningPort: 8888
 
 # Channel to post the bot status messages in
@@ -62,5 +68,3 @@ roleSync:
     add-role-id-here: "moderator"
     add-role-id-here: "donator"
 ```
-
-Get IDs by turning on developer mode in discord and right clicking on a server or user. RoleIDs cannot be gained through Discord so they are displayed when the bot starts.
