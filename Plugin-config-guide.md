@@ -1,9 +1,8 @@
 ## Plugin config guide:
-*Location: Global config dir -> SCPDiscord/config.yml*
 
-The only normal server config entry is `scpdiscord_config` which decides what plugin config to use, you can use this to have different configs for different plugins. Default is config.yml.
+**Read the previous guide if you have not yet, you will need to have read it to find this file.**
 
-Here is the default config with descriptions of what everything does:
+Here is the default config with descriptions of what everything does. Remember to have the bot port mentioned here different from the scpsl server port, or unexpected connection issues will happen. Remember this port as you will need to put it in the bot config too.
 
 ```yaml
 ############# SCPDiscord configuration file #############
