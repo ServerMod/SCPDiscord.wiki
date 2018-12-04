@@ -20,4 +20,4 @@ They will create the following plugin configs when they are started:
 
 ![](https://cdn.discordapp.com/attachments/490327563525292032/519654938746552328/unknown.png)
 
-These files are plugin configs for SCPDiscord and you can learn how to set them up in the next step [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide)
+## You can learn how to set the configs up in the next step [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide)
