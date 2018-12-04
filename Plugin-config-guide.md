@@ -2,7 +2,7 @@
 
 **Read the previous guide if you have not yet, you will need to have read it to find this file.**
 
-Here is the default config with descriptions of what everything does. Remember to have the bot port mentioned here different from the scpsl server port, or unexpected connection issues will happen. Remember this port as you will need to put it in the bot config too.
+Here is the default config with descriptions of what everything does. Remember to have the bot port mentioned here **different from the scpsl server port**, or unexpected connection issues will happen. Remember this port as you will need to put it in the bot config too.
 
 ```yaml
 ############# SCPDiscord configuration file #############
