@@ -6,7 +6,7 @@ Also, if you have downloaded the bot directly from the repo rather than from the
 
 ## Bot setup:
 
-First of all you need to create a bot and add it to your server from here: https://discordapp.com/developers/ 
+First of all you need to create a Discord bot and add it to your server from here: https://discordapp.com/developers/ 
 
 This is very simple, and you can follow [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token).
 
