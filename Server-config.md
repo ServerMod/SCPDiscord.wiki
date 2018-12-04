@@ -13,7 +13,7 @@ The plugin does however have one single entry in the server config and it is ver
 If you have three servers on Windows and you set `scpdiscord_config` to server1.yml, server2.yml and server3.yml respectively:
 
 ![](https://cdn.discordapp.com/attachments/490327563525292032/519657353537257472/unknown.png)
-![](https://cdn.discordapp.com/attachments/490327563525292032/519657533829545994/unknown.png)
+![](https://cdn.discordapp.com/attachments/490327563525292032/519658274841296897/unknown.png)
 ![](https://cdn.discordapp.com/attachments/490327563525292032/519657666314764300/unknown.png)
 
 They will create the following plugin configs when they are started:
