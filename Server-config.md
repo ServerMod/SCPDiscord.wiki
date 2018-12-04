@@ -4,7 +4,8 @@ Examples of this is ~/.config/SCPSL/SCPDiscord on Ubuntu and %appdata%/Roaming/S
 
 **Important!**
 
-The plugin does only have one single entry in the server config and it is very important if you run several servers.
+The plugin does however have one single entry in the server config and it is very important that you use this if you run several servers.
+
 `scpdiscord_config` - Decides what plugin config to use, you can for instance make it `server1.yml` and then in another server config `server2.yml`. The default is `config.yml`.
 
 **Example:**
