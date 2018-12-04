@@ -5,28 +5,21 @@ There are several languages included in the plugin dll. The current languages ar
 * Russian
 * French
 
-You can choose which language you want to use by setting the config entry `discord_language` to the name of the language in all lower-case.
+You can choose which language you want to use by setting the config entry `settings.language` to the name of the language file in all lower-case. You can find the language files in SCPDiscord/Languages in your global config directory.
 
-# Editing a language
+# Editing or adding a new language
 
-If you only want to edit a language file you need to turn off `discord_overwrite_language` in the config. Otherwise your changes will be overwritten on server restart. You can find the existing files in `SCPDiscord_Languages/` in your config directory.
+If you are making a new language you can copy the english.yml file and name the new file something in all lowercase. Otherwise you can just edit the english file directly. Below is a more in depth guide, but you can just edit the existing words instead if you wish.
 
-# Adding a new language
-
-If your language is not included by default, you can add a new one by renaming one of the existing language files and editing it. You can find the existing files in `SCPDiscord_Languages/` in your config directory.
-
-Do not keep the same name as the included language files are overwritten with the latest version every time the server starts unless you turn `discord_overwrite_language` off in the config. If you for instance want to make a new English version localised to the UK, name it `english_uk.yml` or something similar.
-
-The file name is what you put in the `discord_language` config entry later to use your new language, and has to be all lower-case.
-
-If you want to you can add your language file to the default languages by either making a pull request here on github or by sending it to me either in an issue here or in Discord.
+If you want to you can submit your language file to the default languages by either making a pull request here on GitHub or by sending it to me either in an issue here or in Discord.
 
 ### Messages
 These are the messages that are sent to Discord, you can add variables to them with the <var:name> syntax. If you for instance want to add an IP-address to the OnConnect event message you can put `"Player is connecting with IP address <var:ipaddress>."` which will become for instance `Player is connecting with IP address 127.0.0.1.` in Discord.
 
-All available variables are listed as comments above each event.
+All available variables are listed as comments on each event.
 
 ### Regex
+This will not be necessary for most users.
 
 Aside from the messages themselves, the language file contains several different regex options. You can add any number of regular expression to each entry by separating them with a comma, check the `english.yml` file for examples of this.
 
