@@ -1,10 +1,9 @@
 ## Plugin config guide:
-
+*Location: SCPDiscord/config.yml*
 Here is the default config with descriptions of what everything does:
 
 ```yaml
 ############# SCPDiscord configuration file #############
-
 
 # Connection settings
 bot:
