@@ -6,3 +6,9 @@ Examples of this is ~/.config/SCPSL/SCPDiscord on Ubuntu and %appdata%/SCPSL/SCP
 
 The plugin does only have one single entry in the server config and it is very important if you run several servers.
 `scpdiscord_config` - Decides what plugin config to use, you can for instance make it `server1.yml` and then in another server config `server2.yml`. The default is `config.yml`.
+
+**Example:**
+
+If you have three servers on Windows and you set `scpdiscord_config` to server1.yml, server2.yml and server3.yml respectively they will create the following files when started:
+
+![](https://cdn.discordapp.com/attachments/490327563525292032/519654938746552328/unknown.png)
