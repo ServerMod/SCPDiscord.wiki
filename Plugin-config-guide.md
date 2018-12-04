@@ -1,7 +1,7 @@
 ## Plugin config guide:
 *Location: Global config dir -> SCPDiscord/config.yml*
 
-The only server config entry is scpdiscord_config which decides what plugin config to use. Default is config.yml.
+The only normal server config entry is `scpdiscord_config` which decides what plugin config to use, you can use this to have different configs for different plugins. Default is config.yml.
 
 Here is the default config with descriptions of what everything does:
 
