@@ -8,7 +8,7 @@
 
 ## Languages
 
-[Adding or switching languages](https://github.com/KarlOfDuty/SCPDiscord/wiki/Language)
+[Adding or switching languages](https://github.com/KarlOfDuty/SCPDiscord/wiki/Languages)
 
 ## Usage
 
