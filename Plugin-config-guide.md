@@ -7,7 +7,7 @@ Here is the default config with descriptions of what everything does. Remember t
 ```yaml
 ############# SCPDiscord configuration file #############
 
-# Connection settings
+# Connection settings, the port cannot be the same as the SCPSL server port.
 bot:
     ip: "127.0.0.1"
     port: 8888
