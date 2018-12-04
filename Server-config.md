@@ -1,6 +1,6 @@
 This plugin does not use the server config for configuration like most others, instead it has it's own plugin config in your global config directory.
 
-Examples of this is ~/.config/SCPSL/SCPDiscord on Ubuntu and %appdata%/SCPSL/SCPDiscord on Windows. The plugin config is automatically created for you the first time you run the plugin.
+Examples of this is ~/.config/SCPSL/SCPDiscord on Ubuntu and %appdata%/Roaming/SCPSL/SCPDiscord on Windows. The plugin config is automatically created for you the first time you run the plugin.
 
 **Important!**
 
