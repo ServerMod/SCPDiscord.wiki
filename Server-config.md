@@ -14,7 +14,7 @@ If you have three servers on Windows and you set `scpdiscord_config` to server1.
 
 ![](https://cdn.discordapp.com/attachments/490327563525292032/519658732595183647/unknown.png)
 ![](https://cdn.discordapp.com/attachments/490327563525292032/519658852665262080/unknown.png)
-![](https://cdn.discordapp.com/attachments/490327563525292032/519658480173449237/unknown.png)
+![](https://cdn.discordapp.com/attachments/490327563525292032/519659054440644628/unknown.png)
 
 They will create the following plugin configs when they are started:
 
