@@ -1,4 +1,4 @@
-## Setup:
+# Setting up the bot application and adding the plugin:
 
 ### **Bot:**
 
@@ -9,12 +9,6 @@
 * If you download the bot directly from the repository rather than the release tab you may have to add Discord.js by doing `npm install discord.js` while in the bot's directory. You may also have to add the yaml library by doing `npm insteall yaml`
 
 * (Optional) If you run the bot on a Linux system I recommend installing [pm2](http://pm2.keymetrics.io/). It automatically restarts the bot if it crashes and you can add several bots to the program so you can simply with one command turn them on or off.
-
-3. Follow the [bot config guide](https://github.com/KarlOfDuty/SCPDiscord/wiki/Bot-Config-Guide).
-
-4. Run `start.bat` or `start.sh` to start the bot. Alternatively use `node .` or `node DiscordBot.js` from commandline while in the bot's directory. The `start.sh` script starts the server in a screen so you can simply press `ctrl-A` `ctrl-d` to have it run in the background. For more info google `linux screen`. 
-
-* If the bot closes instantly add `PAUSE` at the end of the batch file to read any errors or remove the `screen -S <name>` if you are using the sh file.
 
 ### **Plugin:**
 
