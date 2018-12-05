@@ -2,7 +2,7 @@
 
 1. [Setup guide](https://github.com/KarlOfDuty/SCPDiscord/wiki/Setup-Guide)
 
-2. [Server config]()
+2. [Server config](https://github.com/KarlOfDuty/SCPDiscord/wiki/Server-config)
 
 3. [Plugin config guide](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide)
 
