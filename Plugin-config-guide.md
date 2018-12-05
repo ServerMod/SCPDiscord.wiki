@@ -128,4 +128,4 @@ channels:
     onsetntfunitname: [ "default" ]
 ```
 
-## The only part that remains now is the bot config which you can learn about [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Bot-config-guide)
+### The only part that remains now is the bot config which you can learn about [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Bot-config-guide)
