@@ -69,4 +69,9 @@ roleSync:
     "add-role-id-3-here": "donator"
 ```
 
+Run the bot using:
+```
+node SCPDiscordBot.js
+```
+
 ## If you have followed all the steps you should now have a working Discord bot, otherwise contact me in Discord.
