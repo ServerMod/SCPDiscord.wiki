@@ -13,6 +13,10 @@ You can choose which language you want to use by setting the config entry `setti
 
 # Editing or adding a new language
 
+**Make sure the file encoding is UTF-8, other encodings like UTF-8 BOM do not work. Also, make sure the line endings match your operating system.**
+
+In notepad++: ![](https://cdn.discordapp.com/attachments/490327563525292032/534743794097193025/unknown.png)
+
 If you are making a new language you can copy the english.yml file and name the new file something in all lowercase. Otherwise you can just edit the english file directly. Below is a more in depth guide, but you can just edit the existing words instead if you wish.
 
 If you want to you can submit your language file to the default languages by either making a pull request here on GitHub or by sending it to me either in an issue here or in Discord.
