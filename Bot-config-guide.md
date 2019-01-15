@@ -1,6 +1,8 @@
 ## Important bot info:
 
-The recommended setup is that you run one bot server per SCPSL server you have. The reason for this is that one discord bot can only send 5 messages per 5 seconds, so if you have lots of servers sending to the same bot it will get throttled.
+**Using several SCP:SL servers and only one bot server is not supported. Defy at your own risk.**
+
+The recommended setup is that you run one bot server (with one discord bot each) per SCP:SL server you have. The reason for this is that one discord bot can only send 5 messages per 5 seconds, so if you have lots of servers sending to the same bot it will not be able to keep up.
 
 Also, if you have downloaded the bot directly from the repo rather than from the releases tab you have to rename the config from `default_config.yaml` to `config.yaml`. This is to make sure I or anyone else who adds to this bot don't accidentally post their bot token or other sensitive information in the public repository.
 
