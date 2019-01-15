@@ -2,6 +2,8 @@
 
 **Read the previous guide if you have not yet, you will need to read it to know where this file is located.**
 
+Using several SCP:SL servers and only one bot server is not supported. It is also recommended to use one discord bot per bot server. Defy at your own risk.
+
 Here is the default config with descriptions of what everything does. Remember to have the bot port mentioned here **different from the scpsl server port**, or unexpected connection issues will happen. Remember this port as you will need to put it in the bot config too.
 
 ```yaml
