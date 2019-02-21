@@ -4,6 +4,7 @@ There are several languages included in the plugin dll. The current languages ar
 * English (default)
 * English with emotes
 * Russian
+* Russian with emotes
 * Polish
 * Polish with emotes
 * Italian
