@@ -6,7 +6,7 @@ Examples of this is ~/.config/SCPSL/SCPDiscord on Ubuntu and %appdata%/Roaming/S
 
 The plugin does however have one single entry in the server config and it is very important that you use this if you run several servers.
 
-`scpdiscord_config_global` - Decides what plugin config directory to use, true to use the global one, false to use the local one.
+`scpdiscord_config_global` - Decides what plugin config directory to use, true to use the global one, false to use the local one. Defaults to true.
 
 ## **Example:**
 
