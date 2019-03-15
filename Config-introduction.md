@@ -2,7 +2,7 @@ This plugin does not use the server config for configuration like most others, i
 
 Examples of this is ~/.config/SCPSL/SCPDiscord on Ubuntu and %appdata%/Roaming/SCPSL/SCPDiscord on Windows. The plugin config is automatically created for you the first time you run the plugin.
 
-If you are using multiadmin and want to share the global config directory for all the servers set `scpdiscord_config_global` to true
+If you are using multiadmin and want to share the global config directory for all the servers set `scpdiscord_config_global` to true in your server's `config_gameplay.txt` file.
 
 ## **Important!**
 
