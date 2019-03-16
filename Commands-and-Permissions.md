@@ -157,3 +157,12 @@ Enter the console command starting with your command prefix. Example with comman
 * `<discordid>` - The Discord user ID of the player to be removed.
 
 ---
+
+# Permissions
+
+| Permission | Description |
+|--- |--- |
+| `scpdiscord.reload` | Allows a player to reload the plugin. |
+| `scpdiscord.unsync` | Allows a player to unsync other players from discord. |
+| `scpdiscord.verbose`| Allows a player to toggle the verbose setting. |
+| `scpdiscord.debug` | Allows a player to toggle the debug setting. |
