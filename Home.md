@@ -14,4 +14,4 @@
 
 ## Usage
 
-[Commands](https://github.com/KarlOfDuty/SCPDiscord/wiki/Commands)
+[Commands and Permissions](https://github.com/KarlOfDuty/SCPDiscord/wiki/Commands-and-Permissions)
