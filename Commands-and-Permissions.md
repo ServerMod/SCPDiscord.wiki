@@ -160,6 +160,8 @@ Enter the console command starting with your command prefix. Example with comman
 
 # Permissions
 
+(These only apply when using server commands via remote admin, not through discord)
+
 | Permission | Description |
 |--- |--- |
 | `scpdiscord.reload` | Allows a player to reload the plugin. |
