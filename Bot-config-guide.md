@@ -72,7 +72,7 @@ roleSync:
 ```
 Next, open CMD prompt and input
 ```
-pushd (Directory where the .js file is)' Ex. pushd E:\SCPDiscord\SCPDiscord
+pushd (Directory where the .js file is)' Ex. pushd E:\SCPDiscord\SCPDiscord\Bot
 ```
 Then input:
 ```
