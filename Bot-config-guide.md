@@ -70,8 +70,8 @@ roleSync:
     "add-role-id-2-here": "moderator"
     "add-role-id-3-here": "donator"
 ```
-
-Run the bot using:
+Next, open CMD prompt and input 'pushd (Directory where the .js file is)' Ex. 'pushd E:\SCPDiscord\SCPDiscord'
+Then input:
 ```
 node SCPDiscordBot.js
 ```
