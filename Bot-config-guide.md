@@ -72,7 +72,7 @@ roleSync:
 ```
 
 Run the bot using:
-```
+```yaml
 node SCPDiscordBot.js
 ```
 
