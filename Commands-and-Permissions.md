@@ -158,6 +158,51 @@ Enter the console command starting with your command prefix. Example with comman
 
 ---
 
+### GrantVanillaRank
+
+**Command usage:**
+
+`scpd_grantvanillarank/scpd_gvr <steamid/playerid> <rank>` - Gives a player a vanilla rank for their current session.
+
+**Variables:**
+
+* `<steamid/playerid>` - Either the steamid or playerid of the player to grant a rank.
+* `<rank>` - The name of the rank as defined in the vanilla config.
+
+---
+
+### GrantReservedSlot
+
+**Command usage:**
+
+`scpd_grantreservedslot/scpd_grs <steamid>` - Gives a player a reserved slot on the server.
+
+**Variables:**
+
+* `<steamid>` - The steamid of the player to add.
+
+---
+
+### RemoveReservedSlot
+
+**Command usage:**
+
+`scpd_removereservedslot/scpd_rrs <steamid>` - Removes a reserved slot from a player.
+
+**Variables:**
+
+* `<steamid>` - The steamid of the player to be removed.
+
+---
+
+### Validate
+
+**Command usage:**
+
+`scpd_validate` - Creates a config and language validation report in the console.
+
+---
+
 # Permissions
 
 (These only apply when using server commands via remote admin, not through discord)
@@ -169,3 +214,7 @@ Enter the console command starting with your command prefix. Example with comman
 | `scpdiscord.unsync` | Allows a player to unsync other players from discord. |
 | `scpdiscord.verbose`| Allows a player to toggle the verbose setting. |
 | `scpdiscord.debug` | Allows a player to toggle the debug setting. |
+| `scpdiscord.grantreservedslot` | Allows a player to grant reserved slots. |
+| `scpdiscord.removereservedslot` | Allows a player to remove reserved slots. |
+| `scpdiscord.grantvanillarank` | Allows a player to grant vanilla ranks. |
+| `scpdiscord.validate` | Allows a player to print a config and language validation report in the console. |
