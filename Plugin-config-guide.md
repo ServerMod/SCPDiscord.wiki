@@ -5,6 +5,7 @@
 Here is the default config with descriptions of what everything does. Remember to have the bot port mentioned here **different from the scpsl server port**, or unexpected connection issues will happen. Remember this port as you will need to put it in the bot config too.
 
 ```yaml
+
 ############# SCPDiscord configuration file #############
 
 
@@ -15,7 +16,7 @@ bot:
 
 settings:
     # The language is the same as the name of the language file you want to use.
-    # Included language files: english (default), russian, french, englishemote
+    # Included language files: english (default), russian, french, polish, italian, englishemote, russianemote, frenchemote
     language: "english"
     # Whether or not to show this server's player count in the bot's activity.
     # Set to false to disable.
@@ -31,9 +32,31 @@ settings:
     debug: false
     # Turns on the config validation which shows the values after they have been read by the plugin so you can see they are correct
     configvalidation: false
+    # Whether or not to use the rolesync system
+    rolesync: true
+
+# Sets commands which are run whenever someone with a synced Discord rank joins the server, only the highest one in the list that matches the player is executed
+# Valid variables:
+# steamid
+# playerid
+# name
+# ipadress
+rolesync:
+    - "add-role-id-here":
+        - "scperms_givetemprank <var:steamid> moderator" # If you have no need for a permissions plugin you can also set their vanilla rank using the "scpd_grantvanillarank" command
+        - "pbc <var:steamid> 3 Moderator role synced from Discord."
+        - "scpd_grantreservedslot <var:steamid>"
+    - "add-another-role-id-here":
+        - "scperms_givetemprank <var:steamid> donator"
+        - "pbc <var:steamid> 3 Donator role synced from Discord."
+        - "scpd_grantreservedslot <var:steamid>"
+    - "add-everyone-role-id-here"
+        - "scpd_removereservedslot <var:steamid>"
 
 # Name your channels here, this name is used in the channels section below. The left value is a name of your choice and the right is a channel id you want it to represent.
-aliases: ["default":"add-channel-id-here","staff":"add-channel-id-here"]
+aliases: 
+    - "default": "add-channel-id-here"
+    - "staff": "add-channel-id-here"
 
 # Using the channel aliases above you can direct events to different channels here
 # Set to [] to disable an event.
@@ -47,7 +70,10 @@ channels:
     # Round events
     onroundstart: [ "default", "staff" ]
     onconnect: [ "default", "staff" ]
-    ondisconnect: [ "default", "staff" ]
+    ondisconnect: 
+        default: [ "default", "staff" ]
+        banned: [ "default", "staff" ]
+    onlatedisconnect: []
     oncheckroundend: []
     onroundend: [ "default", "staff" ]
     onwaitingforplayers: [ "default" ]
@@ -57,12 +83,19 @@ channels:
 
     # Environment events
     onscp914activate: []
-    onstartcountdown: 
+    onstartcountdown:
+        noplayer: [ "default" ]
         initiated: [ "default" ]
         resumed: [ "default" ]
-    onstopcountdown: [ "default" ]
+    onstopcountdown:
+        default: [ "default" ]
+        noplayer: [ "default" ]
     ondetonate: [ "default" ]
     ondecontaminate: [ "default" ]
+    onsummonvehicle: 
+        chaos: [ "default" ]
+        mtf: [ "default" ]
+
     
     # Player events
     onplayerhurt:
@@ -72,7 +105,7 @@ channels:
     onplayerdie: 
         default: [ "default" ]
         friendlyfire: [ "default", "staff" ]
-        noattacker: [ "default" ]
+        nokiller: [ "default" ]
     onplayerpickupitem: []
     onplayerdropitem: []
     onplayerjoin: [ "default", "staff" ]
@@ -109,15 +142,51 @@ channels:
         nootherplayer: [ "default" ]
     onplayertriggertesla:
         default: []
-        ignore: []
+        ignored: []
     onscp914changeknob: []
-    
+    onplayerradioswitch: []
+    onmakenoise: []
+    onrecallzombie: []
+    oncallcommand: []
+    onreload: []
+    ongrenadeexplosion: []
+    ongrenadehitplayer: []
+    ongeneratorunlock: [ "default" ]
+    ongeneratoraccess:
+        closed: []
+        opened: []
+    ongeneratorinserttablet: []
+    ongeneratorejecttablet: []
+    on079door:
+        closed: []
+        opened: []
+    on079lock:
+        unlocked: []
+        locked: []
+    on079elevator:
+        up: []
+        down: []
+    on079teslagate: []
+    on079addexp: []
+    on079levelup: [ "default" ]
+    on079unlockdoors: []
+    on079camerateleport: []
+    on079startspeaker: []
+    on079stopspeaker: []
+    on079lockdown: []
+    on079elevatorteleport: []
+
     # Admin events
     onadminquery: [ "staff" ]
     onauthcheck: [ "staff" ]
     onban: 
-        admin: [ "default", "staff" ]
-        console: [ "default", "staff" ]
+        admin: 
+            kick: [ "default", "staff" ]
+            ban: [ "default", "staff" ]
+        console: 
+            kick: [ "default", "staff" ]
+            ban: [ "default", "staff" ]
+
 
     # Team events
     ondecideteamrespawnqueue: []
