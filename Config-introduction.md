@@ -15,6 +15,7 @@ The plugin does however have three specific entries in the vanilla server config
 `scpdiscord_languages_global` - Decides where to place the language folder, true to use the global dir, false to use the local one. Defaults to true.
 
 **Older versions:**
+
 `scpdiscord_config` - Sets the name of the plugin config, this was necessary as all servers shared a config folder back then. Defaulted to `config.yml`.
 
 ## **Example:**
