@@ -6,7 +6,9 @@ The recommended setup is that you run one bot server (with one discord bot each)
 
 Also, if you have downloaded the bot directly from the repo rather than from the releases tab you have to rename the config from `default_config.yaml` to `config.yaml`. This is to make sure I or anyone else who adds to this bot don't accidentally post their bot token or other sensitive information in the public repository.
 
-**Note: If you run the plugin and bot on different devices (again, not supported) over the internet make sure only the ip the plugin is running on is allowed to connect to the bot using your firewall. The bot is made to be used internally on the same device/network as the plugin so there is no authentication of messages.**
+**Note: The bot has no authorization of incoming connections so if you use it over the internet, which again is not supported but possible, you need to set your firewall to only allow connections from the plugin's IP address.
+
+If you leave the port open to the entire internet others may gain access to sending their own discord messages through the bot.**
 ## Bot setup:
 
 First of all you need to create a Discord bot and add it to your server from here: https://discordapp.com/developers/ 
