@@ -4,6 +4,8 @@
 
 Here is the default config with descriptions of what everything does. Remember to have the bot port mentioned here **different from the scpsl server port**, or unexpected connection issues will happen. Remember this port as you will need to put it in the bot config too.
 
+**Note: Keeping the bot and plugin on different devices is not supported but is possible, you will have to deal with the issues this may result in yourself if you choose to do so. Simply change the bot ip in the config below to correspond with the other device.**
+
 ```yaml
 
 ############# SCPDiscord configuration file #############
