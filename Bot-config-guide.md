@@ -14,7 +14,7 @@ For instance on Ubuntu using UFW (assuming you have already set ports to be clos
 sudo ufw allow from 111.111.111.111 to any port 8888
 ```
 
-**WARNING:** If you leave the bot port open to the entire internet others may gain access to sending their own discord messages through your bot. Either close the port or read the note above for more info.
+**WARNING:** If you leave the bot port open to the entire internet others may gain access to sending their own discord messages through your bot. Either close the port or read the note above for info on how to run the bot on a different device over the internet securely.
 
 **WARNING:** If you ever reveal the bot token anywhere where it is open to the internet you need to reset it immediately as it gives others full access to the bot's Discord account. If someone has your bot token they can use it to do whatever they want with your Discord server, including deleting it.
 
