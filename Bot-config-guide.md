@@ -6,8 +6,7 @@ The recommended setup is that you run one bot server (with one discord bot each)
 
 Also, if you have downloaded the bot directly from the repo rather than from the releases tab you have to rename the config from `default_config.yaml` to `config.yaml`. This is to make sure I or anyone else who adds to this bot don't accidentally post their bot token or other sensitive information in the public repository.
 
-**Note:**
-The bot has no authorization of incoming connections so if you use it over the internet, which again is not supported but possible, you need to set your firewall to only allow connections from the plugin's IP address.
+**The bot has no authorization of incoming connections** so if you use it over the internet, which again is not supported but possible, you need to set your firewall to only allow connections from the plugin's IP address.
 
 For instance on Ubuntu using UFW (assuming you have already set ports to be closed by default):
 ```
