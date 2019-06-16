@@ -13,6 +13,8 @@ For instance on Ubuntu using UFW (assuming you have already set ports to be clos
 sudo ufw allow from 111.111.111.111 to any port 8888
 ```
 
+This only allows the IP 111.111.111.111 to connect to the bot on port 8888.
+
 **SECURITY WARNING:**
 
 If you leave the bot port open to the entire internet others may gain access to sending their own discord messages through your bot. Either close the port or read the note above for info on how to run the bot on a different device over the internet securely.
