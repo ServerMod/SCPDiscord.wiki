@@ -15,7 +15,7 @@ sudo ufw allow from 111.111.111.111 to any port 8888
 
 This only allows the IP 111.111.111.111 to connect to the bot on port 8888.
 
-If you leave the port open to the entire internet anyone can send Discord messages through the bot and change the channel topic.
+**If you leave the port open to the entire internet anyone can send Discord messages through the bot and change the channel topic.**
 
 **SECURITY WARNING:**
 
