@@ -1,6 +1,6 @@
 This plugin does not use the server config for configuration like most others, instead it has it's own plugin config in your config directory.
 
-The plugin config is automatically created for you the first time you run the plugin.
+The plugin config is automatically created for you the first time you run the plugin. The path is printed in the server console on startup.
 
 ## **Important!**
 
