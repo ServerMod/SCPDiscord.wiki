@@ -18,16 +18,4 @@ The plugin does however have three specific entries in the vanilla server config
 
 `scpdiscord_config` - Sets the name of the plugin config, this was necessary as all servers shared a config folder back then. Defaulted to `config.yml`.
 
-## **Example:**
-
-If you have three servers on Windows and you set `scpdiscord_config` to server1.yml, server2.yml and server3.yml respectively:
-
-![](https://cdn.discordapp.com/attachments/490327563525292032/519693312815529994/unknown.png)
-![](https://cdn.discordapp.com/attachments/490327563525292032/519693179579138055/unknown.png)
-![](https://cdn.discordapp.com/attachments/490327563525292032/519693117113368596/unknown.png)
-
-They will create the following plugin configs when they are started:
-
-![](https://cdn.discordapp.com/attachments/490327563525292032/519654938746552328/unknown.png)
-
 ## You can learn how to set the configs up in the next step [here](https://github.com/KarlOfDuty/SCPDiscord/wiki/Plugin-config-guide)
