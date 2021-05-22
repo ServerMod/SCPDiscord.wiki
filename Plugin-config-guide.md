@@ -7,8 +7,7 @@ Here is the default config with descriptions of what everything does. Remember t
 **Note: Keeping the bot and plugin on different devices is not supported but is possible, you will have to deal with the issues this may result in yourself if you choose to do so. Simply change the bot ip in the config below to correspond with the other device.**
 
 ```yaml
-
-############# SCPDiscord configuration file #############
+﻿############# SCPDiscord configuration file #############
 
 
 # Connection settings, the port cannot be the same as the SCPSL server port.
@@ -40,20 +39,22 @@ settings:
 # Sets commands which are run whenever someone with a synced Discord rank joins the server, only the highest one in the list that matches the player is executed
 # Valid variables:
 # steamid
+# userid
 # playerid
 # name
 # ipadress
+# Turn on debug above to see console feedback when the commands are used
 rolesync:
     - "add-role-id-here":
-        - "scperms_givetemprank <var:steamid> moderator" # If you have no need for a permissions plugin you can also set their vanilla rank using the "scpd_grantvanillarank" command
-        - "pbc <var:steamid> 3 Moderator role synced from Discord."
-        - "scpd_grantreservedslot <var:steamid>"
+        - "scperms_givetemprank moderator <var:userid>" # If you have no need for a permissions plugin you can also set their vanilla rank using the "scpd_grantvanillarank" command
+        - "pbc <var:playerid> 3 Moderator role synced from Discord."
+        - "scpd_grantreservedslot <var:userid>"
     - "add-another-role-id-here":
-        - "scperms_givetemprank <var:steamid> donator"
-        - "pbc <var:steamid> 3 Donator role synced from Discord."
-        - "scpd_grantreservedslot <var:steamid>"
+        - "scperms_givetemprank donator <var:userid>"
+        - "pbc <var:playerid> 3 Donator role synced from Discord."
+        - "scpd_grantreservedslot <var:userid>"
     - "add-everyone-role-id-here":
-        - "scpd_removereservedslot <var:steamid>"
+        - "scpd_removereservedslot <var:userid>"
 
 # Name your channels here, this name is used in the channels section below. The left value is a name of your choice and the right is a channel id you want it to represent.
 aliases: 
@@ -70,12 +71,10 @@ channels:
     topic: [ "default", "staff" ]
 
     # Round events
-    onroundstart: [ "default", "staff" ]
-    onconnect: [ "default", "staff" ]
-    ondisconnect: 
-        default: [ "default", "staff" ]
-        banned: [ "default", "staff" ]
-    onlatedisconnect: []
+    onroundstart: []
+    onconnect: []
+    ondisconnect: []
+    onplayerleave: [ "default" ]
     oncheckroundend: []
     onroundend: [ "default", "staff" ]
     onwaitingforplayers: [ "default" ]
@@ -111,7 +110,7 @@ channels:
     onplayerpickupitem: []
     onplayerdropitem: []
     onplayerjoin: [ "default", "staff" ]
-    onnicknameset: [ "default", "staff" ]
+    onnicknameset: []
     onassignteam: []
     onsetrole: []
     oncheckescape:
@@ -177,6 +176,7 @@ channels:
     on079stopspeaker: []
     on079lockdown: []
     on079elevatorteleport: []
+    onplayerdropallitems: []
 
     # Admin events
     onadminquery: [ "staff" ]
