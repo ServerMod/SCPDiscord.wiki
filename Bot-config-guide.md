@@ -2,9 +2,7 @@
 
 **Using several SCP:SL servers and only one bot server is not supported. Defy at your own risk.**
 
-The recommended setup is that you run one bot server (with one discord bot each) per SCP:SL server you have. The reason for this is that one discord bot can only send 5 messages per 5 seconds, so if you have lots of servers sending to the same bot it will not be able to keep up.
-
-Also, if you have downloaded the bot directly from the repo rather than from the releases tab you have to rename the config from `default_config.yaml` to `config.yaml`. This is to make sure I or anyone else who adds to this bot don't accidentally post their bot token or other sensitive information in the public repository.
+If you have downloaded the bot directly from the repo rather than from the releases tab you have to rename the config from `default_config.yml` to `config.yml`. This is to make sure I or anyone else who adds to this bot don't accidentally post their bot token or other sensitive information in the public repository.
 
 **The bot has no authorization of incoming connections** so if you use it over the internet, which again is not supported but possible, you need to set your firewall to only allow connections from the plugin's IP address to the bot's port.
 
@@ -31,62 +29,82 @@ This is very simple, and you can follow [this guide](https://github.com/reactifl
 
 ## Config setup:
 
-The different options are described in the config. Get Discord IDs by turning on developer mode in Discord and right clicking on a server or user. RoleIDs cannot be gained as easily through Discord so they are displayed when the bot starts.
+The different options are described in the config. Get Discord IDs by turning on developer mode in Discord and right clicking on a server, role or user.
 
 ```yaml
-# The bot token from https://discordapp.com/developers/
-token: "add-your-token-here"
+﻿bot:
+    # The bot token from https://discord.com/developers/applications
+    token: "add-your-token-here"
 
-# Prefix for discord commands
-prefix: "+"
+    # You need to enter your server id here to use role syncing, this will also show your server's roleIDs on startup
+    server-id: 000000000000000000
 
-# Port to listen on, this has to be the same as the "bot port" in the plugin config and all bots you run have to have different ports or they will clash.
-listeningPort: 8888
+    # Prefix for discord commands
+    prefix: "+"
 
-# Channel to post the bot status messages in
-statusChannels: [ "add-channel-id-here", "add-channel-id-here" ]
+    # Channel to post the bot status messages in
+    status-channels: [ 000000000000000000, 111111111111111111 ]
 
-# The channels where bot commands can be used
-commandChannels: [ "add-channel-id-here", "add-channel-id-here" ]
+    # The channels where bot commands can be used
+    command-channels: [ 000000000000000000, 111111111111111111 ]
 
-# Log more messages to the console, useful for debugging
-verbose: false
+    # Decides what messages are shown in console
+    # Possible values are: Critical, Error, Warning, Information, Debug.
+    log-level: "Information"
 
-# Message cooldown, number of milliseconds to wait between sending messages. Use this if your server sends too many messages for the bot to keep up. (Bot will get delayed if it hits more than 5 messages per 5 seconds)
-cooldown: 1000
+    # Sets the type of activity for the bot to display in its presence status when the server is offline
+    # Possible values are: Playing, Streaming, ListeningTo, Watching, Competing
+    presence-type: "Watching"
 
-# Message cooldown in milliseconds, use this if you want to keep players from ghosting by looking at the Discord channel while they play.
-delay: 0
+    # Sets the activity text shown in the bot's status
+    presence-text: "for server startup..."
 
-# Set permissions for discord roles here, the list names are the names of the discord roles and the list items are the first word of a command. Discord admins have access to all commands.
+    # Message cooldown, number of milliseconds to wait between sending messages. Use this if your server sends too many messages for the bot to keep up. (Bot will get delayed if it hits more than 5 messages per 5 seconds)
+    message-cooldown: 1000
+
+    # Message cooldown in milliseconds, use this if you want to keep players from ghosting by looking at the Discord channel while they play.
+    message-delay: 0
+
+plugin:
+    # Host to listen on, localhost by default. In case you want server to listen on 0.0.0.0, make sure your firewall rules are correct
+    address: "127.0.0.1"
+
+    # Port to listen on, this has to be the same as the "bot port" in the plugin config and all bots you run have to have different ports or they will clash.
+    port: 8888
+
+# Set permissions for discord roles here.
+# The dictionary defines the role ids and the commands they have access to.
+# If a role has access to "server aabbcc" all users with that role will be able 
+# to use the command "+server aabbcc" but also any command starting with it such as "+server aabbccdd"
 permissions:
-    "add-role-id-1-here": # An everyone role example
+    000000000000000000: # An everyone role example
         - list
-    "add-role-id-2-here": # A donator role example
+    111111111111111111: # A donator role example
         - vs_whitelist
         - syncrole
         - unsyncrole
-    "add-role-id-3-here": # A moderator example
+    222222222222222222: # A moderator example
         - syncrole
         - ban
         - unban
         - kick
-        - roundrestart
-        - hidetag
-        - showtag
-        - vs_reload
-        - vs_enable
-        - vs_disable
-        - scpd_reload
-        - scpd_unsync
-
-# You need to enter your server id here to use role syncing, this will also show your server's roleIDs on startup
-serverID: "add-server-id-here"
+        - kickall
+        - server roundrestart
+        - server hidetag
+        - server showtag
+        - server vs_reload
+        - server vs_enable
+        - server vs_disable
+        - server scpd_reload
+        - server scpd_unsync
 ```
 
 Run the bot using:
 ```yaml
-node SCPDiscordBot.js
+# Linux:
+./SCPDiscordBot
+# Windows
+./SCPDiscordBot.exe
 ```
 
 ## If you have followed all the steps you should now have a working Discord bot, otherwise contact me in Discord.
