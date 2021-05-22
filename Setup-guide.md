@@ -1,8 +1,10 @@
 # Setting up the bot application and adding the plugin:
 
+[Download the SCPDiscord archive](https://github.com/KarlOfDuty/SCPDiscord/releases)
+
 ### **Bot:**
 
-[Download the SCPDiscord archive](https://github.com/KarlOfDuty/SCPDiscord/releases) and extract the bot anywhere you wish outside of the server directory.
+Extract the bot anywhere you wish outside of the server directory.
 
 ### **Plugin:**
 
