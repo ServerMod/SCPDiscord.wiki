@@ -32,20 +32,20 @@ This is very simple, and you can follow [this guide](https://github.com/reactifl
 The different options are described in the config. Get Discord IDs by turning on developer mode in Discord and right clicking on a server, role or user.
 
 ```yaml
-﻿bot:
+bot:
     # The bot token from https://discord.com/developers/applications
     token: "add-your-token-here"
 
-    # You need to enter your server id here to use role syncing, this will also show your server's roleIDs on startup
+    # Your Discord server's ID.
     server-id: 000000000000000000
 
-    # Prefix for discord commands
+    # Prefix for discord commands.
     prefix: "+"
 
-    # Channel to post the bot status messages in
+    # Channel to post the bot status messages in.
     status-channels: [ 000000000000000000, 111111111111111111 ]
 
-    # The channels where bot commands can be used
+    # The channels where bot commands can be used.
     command-channels: [ 000000000000000000, 111111111111111111 ]
 
     # Decides what messages are shown in console
@@ -56,23 +56,17 @@ The different options are described in the config. Get Discord IDs by turning on
     # Possible values are: Playing, Streaming, ListeningTo, Watching, Competing
     presence-type: "Watching"
 
-    # Sets the activity text shown in the bot's status
+    # Sets the activity text shown in the bot's status.
     presence-text: "for server startup..."
 
-    # Message cooldown, number of milliseconds to wait between sending messages. Use this if your server sends too many messages for the bot to keep up. (Bot will get delayed if it hits more than 5 messages per 5 seconds)
-    message-cooldown: 1000
-
-    # Message cooldown in milliseconds, use this if you want to keep players from ghosting by looking at the Discord channel while they play.
-    message-delay: 0
-
 plugin:
-    # Host to listen on, localhost by default. In case you want server to listen on 0.0.0.0, make sure your firewall rules are correct
+    # Host to listen on, localhost by default. In case you want server to listen on 0.0.0.0, make sure your firewall rules are correct.
     address: "127.0.0.1"
 
     # Port to listen on, this has to be the same as the "bot port" in the plugin config and all bots you run have to have different ports or they will clash.
     port: 8888
 
-# Set permissions for discord roles here.
+# Set permissions for discord roles here. (Use 0 to allow anyone to use the command)
 # The dictionary defines the role ids and the commands they have access to.
 # If a role has access to "server aabbcc" all users with that role will be able 
 # to use the command "+server aabbcc" but also any command starting with it such as "+server aabbccdd"
