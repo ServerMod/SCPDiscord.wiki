@@ -85,11 +85,11 @@ Example: `+ban 76561138022363616 4d Bad man.` Bans the player for four days with
 
 ---
 
-### Syncrole
+### Syncsteamid
 
 **Command usage:**
 
-`syncrole <steamid>` - Syncs your discord role to the game.
+`syncsteamid <steamid>` - Syncs your discord role to the game.
 
 **Variables:**
 
