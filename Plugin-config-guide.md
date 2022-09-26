@@ -7,7 +7,7 @@ Here is the default config with descriptions of what everything does. Remember t
 **Note: Keeping the bot and plugin on different devices is not supported but is possible, you will have to deal with the issues this may result in yourself if you choose to do so. Simply change the bot ip in the config below to correspond with the other device.**
 
 ```yaml
-﻿############# SCPDiscord configuration file #############
+############# SCPDiscord configuration file #############
 
 
 # Connection settings, the port cannot be the same as the SCPSL server port.
@@ -17,7 +17,7 @@ bot:
 
 settings:
     # The language is the same as the name of the language file you want to use.
-    # Included language files: english (default), russian, french, polish, italian, englishemote, russianemote, frenchemote
+    # Included language files: english (default), russian, french, polish, italian, finnish, english-emote, russian-emote, french-emote, polish-emote, finnish-emote
     language: "english"
     # Whether or not to show this server's player count in the bot's activity.
     # Set to false to disable.
@@ -35,6 +35,9 @@ settings:
     configvalidation: false
     # Whether or not to use the rolesync system
     rolesync: true
+    # Show that this server is using SCPDiscord using invisible text on Kigen's server list (https://kigen.co/scpsl/browser.php?table=y)
+    # This is just used to count how many servers are running the plugin, but you may hide your server by setting this to false:
+    metrics: true
 
 # Sets commands which are run whenever someone with a synced Discord rank joins the server, only the highest one in the list that matches the player is executed
 # Valid variables:
@@ -42,17 +45,23 @@ settings:
 # userid
 # playerid
 # name
-# ipadress
+# ipaddress
+# discorddisplayname
+# discordusername
+# discordusernamewithdiscriminator
+# discordid
 # Turn on debug above to see console feedback when the commands are used
 rolesync:
     - "add-role-id-here":
         - "scperms_givetemprank moderator <var:userid>" # If you have no need for a permissions plugin you can also set their vanilla rank using the "scpd_grantvanillarank" command
         - "pbc <var:playerid> 3 Moderator role synced from Discord."
         - "scpd_grantreservedslot <var:userid>"
+        - "scpd_setnickname <var:playerid> <var:discorddisplayname>"
     - "add-another-role-id-here":
         - "scperms_givetemprank donator <var:userid>"
         - "pbc <var:playerid> 3 Donator role synced from Discord."
         - "scpd_grantreservedslot <var:userid>"
+        - "scpd_setnickname <var:playerid> <var:discorddisplayname>"
     - "add-everyone-role-id-here":
         - "scpd_removereservedslot <var:userid>"
 
@@ -66,9 +75,6 @@ aliases:
 channels:
     # Bot messages
     statusmessages: [ "default", "staff" ]
-
-    # Channel topic updater
-    topic: [ "default", "staff" ]
 
     # Round events
     onroundstart: []
@@ -96,7 +102,10 @@ channels:
     onsummonvehicle: 
         chaos: [ "default" ]
         mtf: [ "default" ]
-
+    ongeneratorfinish: [ "default" ]
+    onscpdeathannouncement: []
+    oncassiecustomannouncement: []
+    oncassieteamannouncement: []
     
     # Player events
     onplayerhurt:
@@ -130,7 +139,7 @@ channels:
     onspawnragdoll: []
     onlure: [ "default" ]
     oncontain106: [ "default" ]
-    onmedkituse: [ "default" ]
+    onmedicaluse: [ "default" ]
     onshoot:
         default: []
         friendlyfire: []
@@ -156,8 +165,7 @@ channels:
     ongeneratoraccess:
         closed: []
         opened: []
-    ongeneratorinserttablet: []
-    ongeneratorejecttablet: []
+    ongeneratorleverused: [ "default" ]
     on079door:
         closed: []
         opened: []
@@ -188,7 +196,6 @@ channels:
         console: 
             kick: [ "default", "staff" ]
             ban: [ "default", "staff" ]
-
 
     # Team events
     ondecideteamrespawnqueue: []
