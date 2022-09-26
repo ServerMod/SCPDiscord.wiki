@@ -60,25 +60,27 @@ bot:
     presence-text: "for server startup..."
 
 plugin:
-    # Host to listen on, localhost by default. In case you want server to listen on 0.0.0.0, make sure your firewall rules are correct.
+    # Host to listen on, localhost by default. Try changing this to "0.0.0.0" (all addresses available) if the plugin isn't able to connect, some windows setups don't seem to work with a set address to listen on.
+    # In case you want server to listen on something other than "127.0.0.1", make sure your firewall rules are correct so any outside connections are blocked to the port.
     address: "127.0.0.1"
 
     # Port to listen on, this has to be the same as the "bot port" in the plugin config and all bots you run have to have different ports or they will clash.
     port: 8888
 
-# Set permissions for discord roles here. (Use 0 to allow anyone to use the command)
-# The dictionary defines the role ids and the commands they have access to.
-# If a role has access to "server aabbcc" all users with that role will be able 
-# to use the command "+server aabbcc" but also any command starting with it such as "+server aabbccdd"
+# Set permissions for discord roles here.
+# The permissions are sorted by discord role ids, and the permissions are regex patterns.
+# One of the regex patterns associated with one of your roles must match the command you are using for it to be allowed.
+# For instance, if you want to allow someone to use the command "test" but not the command "test test" you can use the permission "test$". The "$" signifies the point where the string ends in regex.
 permissions:
     000000000000000000: # An everyone role example
         - list
     111111111111111111: # A donator role example
         - vs_whitelist
-        - syncrole
+        - syncsteamid
         - unsyncrole
     222222222222222222: # A moderator example
-        - syncrole
+        - syncsteamid
+        - unsyncrole
         - ban
         - unban
         - kick
