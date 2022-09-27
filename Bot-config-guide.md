@@ -31,69 +31,7 @@ This is very simple, and you can follow [this guide](https://github.com/reactifl
 
 The different options are described in the config. Get Discord IDs by turning on developer mode in Discord and right clicking on a server, role or user.
 
-```yaml
-bot:
-    # The bot token from https://discord.com/developers/applications
-    token: "add-your-token-here"
-
-    # Your Discord server's ID.
-    server-id: 000000000000000000
-
-    # Prefix for discord commands.
-    prefix: "+"
-
-    # Channel to post the bot status messages in.
-    status-channels: [ 000000000000000000, 111111111111111111 ]
-
-    # The channels where bot commands can be used.
-    command-channels: [ 000000000000000000, 111111111111111111 ]
-
-    # Decides what messages are shown in console
-    # Possible values are: Critical, Error, Warning, Information, Debug.
-    log-level: "Information"
-
-    # Sets the type of activity for the bot to display in its presence status when the server is offline
-    # Possible values are: Playing, Streaming, ListeningTo, Watching, Competing
-    presence-type: "Watching"
-
-    # Sets the activity text shown in the bot's status.
-    presence-text: "for server startup..."
-
-plugin:
-    # Host to listen on, localhost by default. Try changing this to "0.0.0.0" (all addresses available) if the plugin isn't able to connect, some windows setups don't seem to work with a set address to listen on.
-    # In case you want server to listen on something other than "127.0.0.1", make sure your firewall rules are correct so any outside connections are blocked to the port.
-    address: "127.0.0.1"
-
-    # Port to listen on, this has to be the same as the "bot port" in the plugin config and all bots you run have to have different ports or they will clash.
-    port: 8888
-
-# Set permissions for discord roles here.
-# The permissions are sorted by discord role ids, and the permissions are regex patterns.
-# One of the regex patterns associated with one of your roles must match the command you are using for it to be allowed.
-# For instance, if you want to allow someone to use the command "test" but not the command "test test" you can use the permission "test$". The "$" signifies the point where the string ends in regex.
-permissions:
-    000000000000000000: # An everyone role example
-        - list
-    111111111111111111: # A donator role example
-        - vs_whitelist
-        - syncsteamid
-        - unsyncrole
-    222222222222222222: # A moderator example
-        - syncsteamid
-        - unsyncrole
-        - ban
-        - unban
-        - kick
-        - kickall
-        - server roundrestart
-        - server hidetag
-        - server showtag
-        - server vs_reload
-        - server vs_enable
-        - server vs_disable
-        - server scpd_reload
-        - server scpd_unsync
-```
+[Click here to view default config](https://github.com/KarlOfDuty/SCPDiscord/blob/master/SCPDiscordBot/default_config.yml)
 
 Run the bot using:
 ```yaml
